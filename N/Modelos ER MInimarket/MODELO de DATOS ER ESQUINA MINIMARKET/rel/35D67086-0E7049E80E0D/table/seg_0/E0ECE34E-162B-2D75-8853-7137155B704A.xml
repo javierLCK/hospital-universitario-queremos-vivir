@@ -1,0 +1,127 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="E0ECE34E-162B-2D75-8853-7137155B704A" schemaObject="CA9F28B3-81BA-E1FE-D18A-B698BE9A4B59" name="COTIZACION">
+<sourceConnName>XE_local</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>COTIZACION</sourceObjName>
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:00 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_COTIZACION" id="899D3D79-5556-3E21-C561-7D0D7A2763E1">
+<sourceConnName>XE_local</sourceConnName>
+<sourceObjSchema>COTIZACION</sourceObjSchema>
+<sourceObjName>ID_COTIZACION</sourceObjName>
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="RUN_PROVEEDOR" id="6D794792-5960-227F-5F27-9FB6466C4CB5">
+<sourceConnName>XE_local</sourceConnName>
+<sourceObjSchema>COTIZACION</sourceObjSchema>
+<sourceObjName>RUN_PROVEEDOR</sourceObjName>
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 BYTE</dataTypeSize>
+<ownDataTypeParameters>12 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="3C2C52E0-1000-FB04-776A-C185BADA6170" referredColumn="7813BFE6-EFFA-82C7-CAF4-E030361E7E5E"/>
+</associations>
+</Column>
+<Column name="FECHA_COTIZACION" id="A7D06CA8-52B2-3F0E-00BA-16E6F9604A8B">
+<sourceConnName>XE_local</sourceConnName>
+<sourceObjSchema>COTIZACION</sourceObjSchema>
+<sourceObjName>FECHA_COTIZACION</sourceObjName>
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<dataTypeSize>7</dataTypeSize>
+<ownDataTypeParameters>7,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="FECHA_VALIDEZ" id="EBC79B8F-6975-18BF-B738-A4CB5BB595D1">
+<sourceConnName>XE_local</sourceConnName>
+<sourceObjSchema>COTIZACION</sourceObjSchema>
+<sourceObjName>FECHA_VALIDEZ</sourceObjName>
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<dataTypeSize>7</dataTypeSize>
+<ownDataTypeParameters>7,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="26BA3A1E-82F7-CFCD-E584-EC8333144D65" name="PK_COTIZACION">
+<sourceConnName>XE_local</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>PK_COTIZACION</sourceObjName>
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:02 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="899D3D79-5556-3E21-C561-7D0D7A2763E1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E73DFEB1-B9D6-A799-9571-FA83099E2A70" schemaObject="CA9F28B3-81BA-E1FE-D18A-B698BE9A4B59" name="PK_COTIZACION">
+<sourceConnName>XE_local</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>PK_COTIZACION</sourceObjName>
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="899D3D79-5556-3E21-C561-7D0D7A2763E1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="FCE3A550-4D4D-8E76-4C05-BB351C49E3CA" name="FK_COTIZACION_PROVEEDOR">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:02 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="6D794792-5960-227F-5F27-9FB6466C4CB5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="CK_COTIZACION_FECHAS" directorySegmentName="seg_0" id="C69875AC-6120-8D55-1E80-51709598EA93">
+<sourceConnName>XE_local</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>CK_COTIZACION_FECHAS</sourceObjName>
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:02 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<rule><![CDATA[fecha_validez >= fecha_cotizacion]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

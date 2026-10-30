@@ -1,0 +1,83 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="PROMOCION" directorySegmentName="seg_0" id="F05C66D3-9B21-3769-1FCD-5BB28CC3D099">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:00 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<schemaObject>CA9F28B3-81BA-E1FE-D18A-B698BE9A4B59</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>D0015D15-EE8F-1166-3E3D-CE80F1755F1F</segment>
+<tableSpace>4ADF7E9F-4A34-B181-6742-EA108F589F61</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="CLASIFICACION_PRODUCTO" id="0C3EBB54-73F7-B2CE-3C46-DD40E3BDEED4">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="FECHA_INICIO" id="0D6FBF47-3EEF-9AB1-40CF-2E8C02371E92">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="NOMBRE_PROMOCION" id="1457F5D9-19CB-1112-EFFF-192EBE61501A">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ESTADO" id="335B4A35-E4C3-1165-DE06-07EC4F2A8F73">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="FECHA_TERMINO" id="33715826-C41E-4B86-C492-C164EBF48AE1">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="PORCENTAJE_DESCUENTO" id="5B3A7738-C975-A3D0-F361-0766B1CBDAF7">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_PROMOCION" id="C6233919-EBF7-E0CA-63B9-56912808B049">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<autoIncrementDDL>IDENTITY_CLAUSE</autoIncrementDDL>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="PK_PROMOCION" id="41AE9F2E-9F3B-7620-9739-526219BE3926">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<schemaObject>CA9F28B3-81BA-E1FE-D18A-B698BE9A4B59</schemaObject>
+<segment>D717C1A8-9D12-307A-B77C-A32DB03F3CDB</segment>
+<tableSpace>4ADF7E9F-4A34-B181-6742-EA108F589F61</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_PROMOCION" id="0AC258E0-159A-945D-1F7E-D6366913E6C9">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:02 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<segment>D717C1A8-9D12-307A-B77C-A32DB03F3CDB</segment>
+<tableSpace>4ADF7E9F-4A34-B181-6742-EA108F589F61</tableSpace>
+<existingIndex>41AE9F2E-9F3B-7620-9739-526219BE3926</existingIndex>
+<indexSegment>D717C1A8-9D12-307A-B77C-A32DB03F3CDB</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.storage.oracle.TableCheckConstraintOracle">
+<TableCheckConstraint name="CK_PROMOCION_FECHAS" id="50C8B744-8FD7-AFCB-5D1D-20B771C30671">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:02 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+</TableCheckConstraint>
+</tableCheckConstraints>
+</TableProxyOraclev20c>

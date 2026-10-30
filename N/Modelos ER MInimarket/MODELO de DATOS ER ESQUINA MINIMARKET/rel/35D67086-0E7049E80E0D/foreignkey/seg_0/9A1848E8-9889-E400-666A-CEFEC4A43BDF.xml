@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="9A1848E8-9889-E400-666A-CEFEC4A43BDF" containerWithKeyObject="D60509BF-C55E-4BCA-6407-3C31E8B0091A" localFKIndex="4EF1608E-7AEF-CBEE-C2D0-F1C722F816C4" name="FK_CAJERO_TURNO_TURNO">
+<sourceConnName>XE_local</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>FK_CAJERO_TURNO_TURNO</sourceObjName>
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:02 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<referredTableLongName>SYSTEM.TURNO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>AF481AFF-3B57-6AB9-5221-0CC611244C7A</referredTableID>
+<keyObject>D37AD247-08D5-770E-FC42-8CBDE8BC7FEE</keyObject>
+<referredKeyID>D37AD247-08D5-770E-FC42-8CBDE8BC7FEE</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ID_TURNO</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

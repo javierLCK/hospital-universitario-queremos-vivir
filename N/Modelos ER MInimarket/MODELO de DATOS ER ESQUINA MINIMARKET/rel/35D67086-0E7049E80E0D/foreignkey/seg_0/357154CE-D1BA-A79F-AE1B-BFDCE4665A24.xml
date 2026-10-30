@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="357154CE-D1BA-A79F-AE1B-BFDCE4665A24" containerWithKeyObject="969C473F-640A-50E9-8CAA-40AA0430D16F" localFKIndex="36B6AE4C-031B-82FF-23E0-A41C95A88F29" name="FK_PRODUCTO_MARCA">
+<sourceConnName>XE_local</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>FK_PRODUCTO_MARCA</sourceObjName>
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:02 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<referredTableLongName>SYSTEM.MARCA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>4BA6843A-6DB7-0A4E-7E2D-ADC250689E20</referredTableID>
+<keyObject>ACBFABDB-61DD-DDD2-D5BC-840ACF507352</keyObject>
+<referredKeyID>ACBFABDB-61DD-DDD2-D5BC-840ACF507352</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ID_MARCA</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

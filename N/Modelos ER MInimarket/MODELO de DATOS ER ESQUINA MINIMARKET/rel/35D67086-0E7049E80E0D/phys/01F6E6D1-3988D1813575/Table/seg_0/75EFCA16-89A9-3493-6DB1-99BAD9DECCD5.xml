@@ -1,0 +1,88 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="DETALLE_VENTA" directorySegmentName="seg_0" id="75EFCA16-89A9-3493-6DB1-99BAD9DECCD5">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:00 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<schemaObject>CA9F28B3-81BA-E1FE-D18A-B698BE9A4B59</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>D0015D15-EE8F-1166-3E3D-CE80F1755F1F</segment>
+<tableSpace>4ADF7E9F-4A34-B181-6742-EA108F589F61</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="MONTO_TOTAL" id="0CE7B582-6B81-14DE-EB2F-8F215F5E9BFB">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="ID_PROMOCION" id="128828E9-2FE9-B33C-2888-968A814EEB82">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="NUMERO_COMPROBANTE" id="7019DE07-2578-0064-EAA3-8C42AE20E4E3">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="CODIGO_BARRA" id="C27722F6-35D9-8B41-9761-DEE63B695B83">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="MONTO_DESCUENTO" id="E2DA4E74-E58C-1C34-ABB8-F84301492748">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<defaultValue>0</defaultValue>
+</ColumnProxy>
+<ColumnProxy name="CANTIDAD" id="ECF98445-C489-67D3-5959-05AA0136A3B4">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="PK_DETALLE_VENTA" id="C4AC3179-A7D8-ACFF-03AC-6FC4E84335DB">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<schemaObject>CA9F28B3-81BA-E1FE-D18A-B698BE9A4B59</schemaObject>
+<segment>D717C1A8-9D12-307A-B77C-A32DB03F3CDB</segment>
+<tableSpace>4ADF7E9F-4A34-B181-6742-EA108F589F61</tableSpace>
+</IndexProxy>
+</indexProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_DET_VENTA_PROMOCION" id="264EDE1A-96FA-15A7-37A6-5B917DD1A76B">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:02 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_DET_VENTA_COMPROBANTE" id="A798D22F-161B-F2F3-6674-5DA324A6AB9A">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:02 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="FK_DET_VENTA_PRODUCTO" id="D8E598E8-7B77-2985-7805-FC565797E23C">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:02 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_DETALLE_VENTA" id="468006D9-0C7D-6476-F9CD-CA8B8325B828">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:02 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<segment>D717C1A8-9D12-307A-B77C-A32DB03F3CDB</segment>
+<tableSpace>4ADF7E9F-4A34-B181-6742-EA108F589F61</tableSpace>
+<existingIndex>C4AC3179-A7D8-ACFF-03AC-6FC4E84335DB</existingIndex>
+<indexSegment>D717C1A8-9D12-307A-B77C-A32DB03F3CDB</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>

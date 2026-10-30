@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="ECA81D4C-7871-6193-A8EF-B511859154FF" containerWithKeyObject="291CA751-5B13-5F75-AFDA-3076164ACE75" localFKIndex="9E27B905-755B-9211-6D16-3829EF6071AF" name="FK_DET_COT_COTIZACION">
+<sourceConnName>XE_local</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>FK_DET_COT_COTIZACION</sourceObjName>
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:02 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<referredTableLongName>SYSTEM.COTIZACION</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>E0ECE34E-162B-2D75-8853-7137155B704A</referredTableID>
+<keyObject>26BA3A1E-82F7-CFCD-E584-EC8333144D65</keyObject>
+<referredKeyID>26BA3A1E-82F7-CFCD-E584-EC8333144D65</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>ID_COTIZACION</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

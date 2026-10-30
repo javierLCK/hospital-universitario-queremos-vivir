@@ -1,0 +1,55 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="CAJERO" directorySegmentName="seg_0" id="5736B4A4-C52A-1C75-CDD0-965515B8E93E">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:00 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<schemaObject>CA9F28B3-81BA-E1FE-D18A-B698BE9A4B59</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>D0015D15-EE8F-1166-3E3D-CE80F1755F1F</segment>
+<tableSpace>4ADF7E9F-4A34-B181-6742-EA108F589F61</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="RUN_CAJERO" id="A7C7F658-5FAB-A213-E036-8A88BFA161A0">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="NOMBRE_COMPLETO" id="E828B410-725E-2E56-1AA5-DD2B93CE7766">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="VALOR_HORA" id="E9699C1C-D9CF-7D70-9D35-0315C97535F0">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="PK_CAJERO" id="503D190F-6A24-C956-62A9-55C88EF46E24">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<schemaObject>CA9F28B3-81BA-E1FE-D18A-B698BE9A4B59</schemaObject>
+<segment>D717C1A8-9D12-307A-B77C-A32DB03F3CDB</segment>
+<tableSpace>4ADF7E9F-4A34-B181-6742-EA108F589F61</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_CAJERO" id="68E85EFC-1C78-99E9-ECE4-3711E05BBC94">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:02 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<segment>D717C1A8-9D12-307A-B77C-A32DB03F3CDB</segment>
+<tableSpace>4ADF7E9F-4A34-B181-6742-EA108F589F61</tableSpace>
+<existingIndex>503D190F-6A24-C956-62A9-55C88EF46E24</existingIndex>
+<indexSegment>D717C1A8-9D12-307A-B77C-A32DB03F3CDB</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>
