@@ -45,7 +45,7 @@ La documentación contemplará:
 
 ## 6. Tecnologías
 
-Las tecnologías de desarrollo se definirán durante la planificación técnica del proyecto.
+La actividad final de la Unidad 3 trabaja con XAMPP, PHP, HTML, CSS y JavaScript sobre el prototipo existente. El código fuente incorporado está en [`prototipo/hospital_queremos_vivir/`](prototipo/hospital_queremos_vivir/); consulta sus instrucciones de [instalación](prototipo/hospital_queremos_vivir/INSTALACION_UNICA.md).
 
 ## 7. Organización del proyecto
 
@@ -53,10 +53,20 @@ La documentación, el código fuente y las pruebas se organizarán para facilita
 
 ## 8. Estado del proyecto
 
-**Estado actual:** configuración inicial del repositorio y organización de los requerimientos.
+**Estado actual:** documentación de requerimientos, arquitectura, modelo de datos, casos de uso y pruebas previas. Se incorporaron la actividad final y la rúbrica integradora ISI601. Las mejoras de ingreso y reserva están preparadas; la validación con XAMPP, usuarios y dos navegadores sigue pendiente de ejecución y evidencia.
 
 Las funcionalidades se considerarán implementadas únicamente cuando se hayan desarrollado y verificado.
 
 ## 9. Documento de referencia
 
 Los requerimientos iniciales se obtienen del documento de contexto general del Hospital Universitario «Queremos Vivir».
+
+## 10. Actividad final de la Unidad 3
+
+- [Consigna de la actividad](Doc/Actividad_Final_Unidad_3_ISI601.docx)
+- [Rúbrica integradora](Doc/Rubrica_Integradora_ISI601.docx)
+- [Análisis y seguimiento de requisitos](Doc/Analisis_Actividad_Final_Unidad_3_ISI601.md)
+- [Cambios, diagramas y plan de validación](Doc/Actividad_Final_Unidad_3_Seguimiento.md)
+- [Informe de avance en PDF](Doc/Informe_Avance_Actividad_Final_Unidad_3_ISI601.pdf)
+
+La actividad solicita mejorar dos pantallas del prototipo, actualizar su diálogo y estados, realizar una revisión por roles, ejecutar y registrar pruebas, y entregar el código actualizado con instrucciones para localhost. Las observaciones de usuarios, capturas, resultados y regresión solo deben declararse completados después de su ejecución real.

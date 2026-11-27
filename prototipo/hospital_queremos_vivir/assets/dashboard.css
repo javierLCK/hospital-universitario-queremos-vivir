@@ -1,0 +1,10 @@
+body { min-width: 0; }
+.bed-summary { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+.shortcut-heading { margin: 27px 0 14px; }
+.shortcut-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
+.shortcut { display: flex; flex-direction: column; min-height: 156px; padding: 20px; border: 1px solid #dfe6ea; border-radius: 10px; background: #fff; box-shadow: 0 2px 7px #1f384b0a; color: #20394e; text-decoration: none; transition: border-color .15s, transform .15s; }
+.shortcut:hover, .shortcut:focus-visible { border-color: #17865b; transform: translateY(-2px); outline: none; }
+.shortcut strong { font-size: 15px; }
+.shortcut span { margin-top: 10px; color: #647987; font-size: 12px; line-height: 1.5; }
+.shortcut em { margin-top: auto; padding-top: 14px; color: #147750; font-style: normal; font-size: 12px; font-weight: 700; }
+@media (max-width: 800px) { .sidebar { position: static; width: 100%; } .app { display: block; } .main { margin-left: 0; width: 100%; } .user { display: none; } .content { padding: 24px 18px; } }
