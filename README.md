@@ -68,5 +68,6 @@ Los requerimientos iniciales se obtienen del documento de contexto general del H
 - [Análisis y seguimiento de requisitos](Doc/Analisis_Actividad_Final_Unidad_3_ISI601.md)
 - [Cambios, diagramas y plan de validación](Doc/Actividad_Final_Unidad_3_Seguimiento.md)
 - [Informe de avance en PDF](Doc/Informe_Avance_Actividad_Final_Unidad_3_ISI601.pdf)
+- [Paquete XAMPP actualizado (ZIP)](Entregables/Actividad_Final_Unidad_3_Hospital_XAMPP.zip)
 
 La actividad solicita mejorar dos pantallas del prototipo, actualizar su diálogo y estados, realizar una revisión por roles, ejecutar y registrar pruebas, y entregar el código actualizado con instrucciones para localhost. Las observaciones de usuarios, capturas, resultados y regresión solo deben declararse completados después de su ejecución real.
