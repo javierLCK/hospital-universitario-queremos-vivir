@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<ProcessModel class="oracle.dbtools.crest.model.design.process.ProcessModel" name="Process Model" id="21E00568-398F-E9BF-54AD-AC145E8EA2A3">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:28:18 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</ProcessModel>

@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="23BF6781-1272-31B3-D739-AAFED432C97E" containerWithKeyObject="75EFCA16-89A9-3493-6DB1-99BAD9DECCD5" localFKIndex="A798D22F-161B-F2F3-6674-5DA324A6AB9A" name="FK_DET_VENTA_COMPROBANTE">
+<sourceConnName>XE_local</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>FK_DET_VENTA_COMPROBANTE</sourceObjName>
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:02 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<referredTableLongName>SYSTEM.COMPROBANTE_VENTA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>FB4DF0F5-8349-2FAC-597B-B44CF53E2216</referredTableID>
+<keyObject>2A462CDC-200A-94B0-AC30-6119105D258E</keyObject>
+<referredKeyID>2A462CDC-200A-94B0-AC30-6119105D258E</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>NUMERO_COMPROBANTE</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

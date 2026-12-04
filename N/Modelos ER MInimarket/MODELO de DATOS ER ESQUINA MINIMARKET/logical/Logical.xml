@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="16B73A07-0BC5-E54E-C12F-0E940F3EC364" mainViewID="320C8A68-BF13-BCB8-D367-F75468014528">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:28:18 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

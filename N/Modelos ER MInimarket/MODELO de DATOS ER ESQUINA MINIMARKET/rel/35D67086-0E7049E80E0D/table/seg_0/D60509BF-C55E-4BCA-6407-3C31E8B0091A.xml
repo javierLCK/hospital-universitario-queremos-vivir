@@ -1,0 +1,134 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="D60509BF-C55E-4BCA-6407-3C31E8B0091A" schemaObject="CA9F28B3-81BA-E1FE-D18A-B698BE9A4B59" name="CAJERO_TURNO">
+<sourceConnName>XE_local</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>CAJERO_TURNO</sourceObjName>
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:00 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="RUN_CAJERO" id="DC07CFC0-47B2-8F6A-7AFC-D2BE0366185D">
+<sourceConnName>XE_local</sourceConnName>
+<sourceObjSchema>CAJERO_TURNO</sourceObjSchema>
+<sourceObjName>RUN_CAJERO</sourceObjName>
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 BYTE</dataTypeSize>
+<ownDataTypeParameters>12 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="BE452012-D1C2-4CCA-E73B-F223895A47A0" referredColumn="A7C7F658-5FAB-A213-E036-8A88BFA161A0"/>
+</associations>
+</Column>
+<Column name="ID_TURNO" id="1B9534ED-C3F9-7E73-385C-FC8A0FD36015">
+<sourceConnName>XE_local</sourceConnName>
+<sourceObjSchema>CAJERO_TURNO</sourceObjSchema>
+<sourceObjName>ID_TURNO</sourceObjName>
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="9A1848E8-9889-E400-666A-CEFEC4A43BDF" referredColumn="6FBC0CE4-64EE-5145-8353-CA2347E83BBB"/>
+</associations>
+</Column>
+<Column name="FECHA_TURNO" id="047ED9AC-E600-2196-F8B2-15308AE6F720">
+<sourceConnName>XE_local</sourceConnName>
+<sourceObjSchema>CAJERO_TURNO</sourceObjSchema>
+<sourceObjName>FECHA_TURNO</sourceObjName>
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<dataTypeSize>7</dataTypeSize>
+<ownDataTypeParameters>7,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ES_DOMINGO" id="EAA64348-B97C-CCE3-BD06-DA874A610A53">
+<sourceConnName>XE_local</sourceConnName>
+<sourceObjSchema>CAJERO_TURNO</sourceObjSchema>
+<sourceObjName>ES_DOMINGO</sourceObjName>
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<constraintName>CK_CAJERO_TURNO_DOMINGO</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1 BYTE</dataTypeSize>
+<listOfValues>
+<valueDef value="&apos;N&apos;" description=""/>
+<valueDef value="&apos;S&apos;" description=""/>
+</listOfValues>
+<defaultValue>&apos;N&apos;</defaultValue>
+<ownDataTypeParameters>1 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="9AE20535-A2D9-B1CF-C9EE-E85A2F0CC2A7" name="PK_CAJERO_TURNO">
+<sourceConnName>XE_local</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>PK_CAJERO_TURNO</sourceObjName>
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:02 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DC07CFC0-47B2-8F6A-7AFC-D2BE0366185D"/>
+<colUsage columnID="1B9534ED-C3F9-7E73-385C-FC8A0FD36015"/>
+<colUsage columnID="047ED9AC-E600-2196-F8B2-15308AE6F720"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E5465992-9680-386F-29AA-49C968673CAC" schemaObject="CA9F28B3-81BA-E1FE-D18A-B698BE9A4B59" name="PK_CAJERO_TURNO">
+<sourceConnName>XE_local</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>PK_CAJERO_TURNO</sourceObjName>
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DC07CFC0-47B2-8F6A-7AFC-D2BE0366185D"/>
+<colUsage columnID="1B9534ED-C3F9-7E73-385C-FC8A0FD36015"/>
+<colUsage columnID="047ED9AC-E600-2196-F8B2-15308AE6F720"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7FF1ECC0-11A8-C89E-9674-90DE2F83947A" name="FK_CAJERO_TURNO_CAJERO">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:02 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DC07CFC0-47B2-8F6A-7AFC-D2BE0366185D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4EF1608E-7AEF-CBEE-C2D0-F1C722F816C4" name="FK_CAJERO_TURNO_TURNO">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:02 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="1B9534ED-C3F9-7E73-385C-FC8A0FD36015"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

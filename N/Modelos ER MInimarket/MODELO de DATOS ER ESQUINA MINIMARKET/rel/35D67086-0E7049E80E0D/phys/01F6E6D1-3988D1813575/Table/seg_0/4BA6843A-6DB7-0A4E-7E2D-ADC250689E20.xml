@@ -1,0 +1,51 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="MARCA" directorySegmentName="seg_0" id="4BA6843A-6DB7-0A4E-7E2D-ADC250689E20">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:00 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<schemaObject>CA9F28B3-81BA-E1FE-D18A-B698BE9A4B59</schemaObject>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<segment>D0015D15-EE8F-1166-3E3D-CE80F1755F1F</segment>
+<tableSpace>4ADF7E9F-4A34-B181-6742-EA108F589F61</tableSpace>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<inMemory>NO</inMemory>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="ID_MARCA" id="6AA030A4-A058-5282-C402-49C98BAF1E12">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<autoIncrementDDL>IDENTITY_CLAUSE</autoIncrementDDL>
+</ColumnProxy>
+<ColumnProxy name="NOMBRE_MARCA" id="7264B657-A695-3EEB-E2F0-D9BF4D095637">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<indexProxies>
+<IndexProxy class="oracle.dbtools.crest.model.design.storage.oracle.v10g.IndexProxyOraclev10g" name="PK_MARCA" id="88AAFEDB-9E11-73EF-9C85-021F1C7A584A">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<schemaObject>CA9F28B3-81BA-E1FE-D18A-B698BE9A4B59</schemaObject>
+<segment>D717C1A8-9D12-307A-B77C-A32DB03F3CDB</segment>
+<tableSpace>4ADF7E9F-4A34-B181-6742-EA108F589F61</tableSpace>
+</IndexProxy>
+</indexProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="PK_MARCA" id="ACBFABDB-61DD-DDD2-D5BC-840ACF507352">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:02 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<segment>D717C1A8-9D12-307A-B77C-A32DB03F3CDB</segment>
+<tableSpace>4ADF7E9F-4A34-B181-6742-EA108F589F61</tableSpace>
+<existingIndex>88AAFEDB-9E11-73EF-9C85-021F1C7A584A</existingIndex>
+<indexSegment>D717C1A8-9D12-307A-B77C-A32DB03F3CDB</indexSegment>
+<indexSort>SORTED</indexSort>
+<usingIndex>BY INDEX NAME</usingIndex>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>

@@ -1,0 +1,198 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="FB4DF0F5-8349-2FAC-597B-B44CF53E2216" schemaObject="CA9F28B3-81BA-E1FE-D18A-B698BE9A4B59" name="COMPROBANTE_VENTA">
+<sourceConnName>XE_local</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>COMPROBANTE_VENTA</sourceObjName>
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:00 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="NUMERO_COMPROBANTE" id="E19FB3AF-35A1-9644-F2D9-644B76D50305">
+<sourceConnName>XE_local</sourceConnName>
+<sourceObjSchema>COMPROBANTE_VENTA</sourceObjSchema>
+<sourceObjName>NUMERO_COMPROBANTE</sourceObjName>
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<autoIncrementDisableCache>false</autoIncrementDisableCache>
+<autoIncrementCache>20</autoIncrementCache>
+<autoIncrementOrder>false</autoIncrementOrder>
+</Column>
+<Column name="FECHA_VENTA" id="8C848BBE-FBEC-2075-F2A3-6A84F3A64AFE">
+<sourceConnName>XE_local</sourceConnName>
+<sourceObjSchema>COMPROBANTE_VENTA</sourceObjSchema>
+<sourceObjName>FECHA_VENTA</sourceObjName>
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<dataTypeSize>7</dataTypeSize>
+<ownDataTypeParameters>7,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TOTAL_VENTA" id="1683C963-A17F-4CC1-F241-855DB1BFCEDD">
+<sourceConnName>XE_local</sourceConnName>
+<sourceObjSchema>COMPROBANTE_VENTA</sourceObjSchema>
+<sourceObjName>TOTAL_VENTA</sourceObjName>
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<constraintName>CK_VENTA_TOTAL</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="total_venta &gt;= 0"/>
+<implementationDef dbType="Oracle Database 21c" definition="total_venta &gt;= 0"/>
+</checkConstraint>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="DESCUENTO" id="2779BEB7-1566-C4FF-99BC-F15D5CF633A3">
+<sourceConnName>XE_local</sourceConnName>
+<sourceObjSchema>COMPROBANTE_VENTA</sourceObjSchema>
+<sourceObjName>DESCUENTO</sourceObjName>
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<constraintName>CK_VENTA_DESCUENTO</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>10</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="descuento IS NULL OR descuento &gt;= 0"/>
+<implementationDef dbType="Oracle Database 21c" definition="descuento IS NULL OR descuento &gt;= 0"/>
+</checkConstraint>
+<ownDataTypeParameters>,10,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="NUMERO_CUPON" id="E09DD163-B2D3-2156-81D5-C1DDE457ED50">
+<sourceConnName>XE_local</sourceConnName>
+<sourceObjSchema>COMPROBANTE_VENTA</sourceObjSchema>
+<sourceObjName>NUMERO_CUPON</sourceObjName>
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="721BFAF4-CCEA-CB28-254C-49F263BCC4E1" referredColumn="7EECD198-1C06-9DFA-2766-4CB06FAD2A52"/>
+</associations>
+</Column>
+<Column name="RUN_CLIENTE" id="54ECCF09-26E1-B803-5316-0C473021E841">
+<sourceConnName>XE_local</sourceConnName>
+<sourceObjSchema>COMPROBANTE_VENTA</sourceObjSchema>
+<sourceObjName>RUN_CLIENTE</sourceObjName>
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 BYTE</dataTypeSize>
+<ownDataTypeParameters>12 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="4F7E5798-267E-1211-CA23-E187D36B56D5" referredColumn="ADF41791-871F-3657-A03A-2B5A8D7A6036"/>
+</associations>
+</Column>
+<Column name="RUN_CAJERO" id="55BFF986-BBFE-ACD7-5B14-AEB0C6061AE1">
+<sourceConnName>XE_local</sourceConnName>
+<sourceObjSchema>COMPROBANTE_VENTA</sourceObjSchema>
+<sourceObjName>RUN_CAJERO</sourceObjName>
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 BYTE</dataTypeSize>
+<ownDataTypeParameters>12 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="54BDEF0C-7C47-108E-E839-8626347A89C1" referredColumn="A7C7F658-5FAB-A213-E036-8A88BFA161A0"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="2A462CDC-200A-94B0-AC30-6119105D258E" name="PK_COMPROBANTE_VENTA">
+<sourceConnName>XE_local</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>PK_COMPROBANTE_VENTA</sourceObjName>
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:02 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E19FB3AF-35A1-9644-F2D9-644B76D50305"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="5991C224-78C8-1D76-69CD-DC005ADBF814" schemaObject="CA9F28B3-81BA-E1FE-D18A-B698BE9A4B59" name="PK_COMPROBANTE_VENTA">
+<sourceConnName>XE_local</sourceConnName>
+<sourceObjSchema>SYSTEM</sourceObjSchema>
+<sourceObjName>PK_COMPROBANTE_VENTA</sourceObjName>
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:01 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E19FB3AF-35A1-9644-F2D9-644B76D50305"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="6C5899A9-59B5-6570-54D9-01D6E54E94E1" name="FK_VENTA_CAJERO">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:02 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="55BFF986-BBFE-ACD7-5B14-AEB0C6061AE1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3807A60D-3C27-2F1B-E6A7-A322CA04B6CD" name="FK_VENTA_CLIENTE">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:02 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="54ECCF09-26E1-B803-5316-0C473021E841"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="05AF3FF5-A9C3-BEB3-6C9C-FCFF1D70A69F" name="FK_VENTA_CUPON">
+<createdBy>Laboratorio_BG</createdBy>
+<createdTime>2026-10-30 18:40:02 UTC</createdTime>
+<ownerDesignName>MODELO de DATOS ER ESQUINA MINIMARKET</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E09DD163-B2D3-2156-81D5-C1DDE457ED50"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>
